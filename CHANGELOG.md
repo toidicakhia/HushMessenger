@@ -4,6 +4,7 @@
 
 ### Changed and fixed
 
+- The patches now take Messenger 590's 32-bit (armeabi-v7a) builds too, all five APKMirror lists (348023501, 348023570, 348023591, 348023603 and 348109934), so a 32-bit phone no longer has to stay on Messenger 588. They share one profile, except 348023570, which keeps its own under other Redex names. Refs #145.
 - A cloned Messenger 590 installs again. Android stopped it with "Failed to install app", because 590 brought a screen whose task name starts with a colon and the clone put its own name in front of that. Names like that are left alone now, since Android already ties them to the clone. Refs #366, #374.
 
 ### Checks
